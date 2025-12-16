@@ -1,0 +1,43 @@
+# Sensitive data files
+values.txt
+*.log
+
+# Database credentials (if you create a separate config file)
+config.php
+db_config.php
+.env
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# PHP specific
+vendor/
+composer.lock
+
+# Node modules (if you add any frontend build tools)
+node_modules/
+package-lock.json
+
+# Build files
+dist/
+build/
+
