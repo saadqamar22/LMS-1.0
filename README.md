@@ -109,12 +109,13 @@ A fully functional **Learning Management System** built using **PHP**, **MySQL**
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/sayan365/student-management-system.git
+   git clone https://github.com/saadqamar22/LMS-1.0.git
    ```
    
 2. **Move the project to XAMPP's htdocs folder:**
 
-    - Place the cloned `student-management-system` folder inside the `htdocs` directory of your XAMPP installation.
+    - Place the cloned `LMS-1.0` folder inside the `htdocs` directory of your XAMPP installation.
+    - Alternatively, rename the folder to `student-management-system` if you prefer that name in your URL.
 
 3. **Set up the database:**
 
@@ -137,7 +138,7 @@ A fully functional **Learning Management System** built using **PHP**, **MySQL**
    - Start Apache and MySQL services
 
 2. **Access the Application:**
-   - Navigate to `http://localhost/student-management-system/` in your browser
+   - Navigate to `http://localhost/LMS-1.0/` in your browser (or `http://localhost/student-management-system/` if you renamed the folder)
    - You will be redirected to the login page if not authenticated
 
 3. **First Time Setup:**
@@ -202,5 +203,8 @@ The system uses the following main tables:
 This open-source project is available under the [MIT License](LICENSE).
 
 ---
-**Author**: Sayan  
+**Author**: Saad Qamar  
+**GitHub**: [@saadqamar22](https://github.com/saadqamar22)  
+**Repository**: [LMS-1.0](https://github.com/saadqamar22/LMS-1.0)  
+
 For any inquiries, feel free to contact via GitHub or other platforms.
